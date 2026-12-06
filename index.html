@@ -187,7 +187,7 @@ const cols=[
 const pics=[
  {cls:'',p:[['bici-grupo.jpg','Grupeta de ciclistas en una carretera de montaña'],['bici-btt.jpg','Bici de montaña junto a un muro de piedra con la sierra al fondo']]},
  {cls:'wide',p:[['moto-hoz.jpg','Grupo de moteros tomando curvas en un cañón de roca'],['moto-puerto.jpg','Moto en una pista de montaña con curvas de herradura']]},
- null];
+ {cls:'wide',p:[['pie-ermita.jpg','Ermita de piedra en lo alto de la hoz'],['pie-vista.jpg','Vista de la sierra y los barrancos cubiertos de pinar']]}];
 document.getElementById('cols').innerHTML=cols.map((c,i)=>{const ph=pics[i];
  const list=`<div><h3>${c[0]}</h3><ul>${c[1].map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span></li>`).join('')}</ul></div>`;
  if(!ph)return `<div class="act">${list}</div>`;
